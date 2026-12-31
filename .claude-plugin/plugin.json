@@ -1,0 +1,10 @@
+{
+  "name": "dev-team",
+  "version": "0.1.0",
+  "description": "A full-stack development team in nine skills: product lead, requirements, design, project setup, web build, testing, code review, release and Android release. One person decides; nothing is done without proof.",
+  "author": { "name": "Eduardo Conde", "url": "https://github.com/TheEduardoConde" },
+  "homepage": "https://github.com/TheEduardoConde/dev-team",
+  "repository": "https://github.com/TheEduardoConde/dev-team",
+  "license": "MIT",
+  "keywords": ["full-stack", "product-management", "testing", "simulation-testing", "code-review", "release"]
+}
